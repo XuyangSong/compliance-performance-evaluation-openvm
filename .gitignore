@@ -1,0 +1,9 @@
+.DS_Store
+target/
+.elixir_ls/
+_build/
+deps/
+.vscode/
+.idea/
+profile.*
+*.proof

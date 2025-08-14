@@ -1,0 +1,31 @@
+[package]
+name = "ecc-example"
+version = "0.0.0"
+edition = "2021"
+
+[workspace]
+members = []
+
+[dependencies]
+openvm = { git = "https://github.com/openvm-org/openvm.git", features = [
+    "std",
+] }
+openvm-algebra-guest = { git = "https://github.com/openvm-org/openvm.git" }
+openvm-ecc-guest = { git = "https://github.com/openvm-org/openvm.git" }
+openvm-k256 = { git = "https://github.com/openvm-org/openvm.git", package = "k256" }
+hex-literal = { version = "0.4.1", default-features = false }
+# openvm-keccak256 = { git = "https://github.com/openvm-org/openvm.git" }
+openvm-sha2 = { git = "https://github.com/openvm-org/openvm.git" }
+elliptic-curve = { version = "0.13.8" }
+
+[features]
+default = []
+
+# remove this if copying example outside of monorepo
+# [patch."https://github.com/openvm-org/openvm.git"]
+# openvm = { path = "../../crates/toolchain/openvm" }
+# openvm-algebra-guest = { path = "../../extensions/algebra/guest" }
+# openvm-ecc-guest = { path = "../../extensions/ecc/guest" }
+# k256 = { path = "../../guest-libs/k256" }
+# openvm-sha2 = { path = "../../guest-libs/sha2" }
+# openvm-keccak256 = { path = "../../guest-libs/keccak256" }
