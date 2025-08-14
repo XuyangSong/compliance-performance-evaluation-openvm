@@ -7,16 +7,19 @@ edition = "2021"
 members = []
 
 [dependencies]
-openvm = { git = "https://github.com/openvm-org/openvm.git", features = [
+openvm = { rev = "bdb4831", git = "https://github.com/openvm-org/openvm.git", features = [
     "std",
 ] }
-openvm-algebra-guest = { git = "https://github.com/openvm-org/openvm.git" }
-openvm-ecc-guest = { git = "https://github.com/openvm-org/openvm.git" }
-openvm-k256 = { git = "https://github.com/openvm-org/openvm.git", package = "k256" }
+openvm-algebra-guest = { rev = "bdb4831", git = "https://github.com/openvm-org/openvm.git" }
+openvm-ecc-guest = { rev = "bdb4831", git = "https://github.com/openvm-org/openvm.git", features = ["k256"] }
+# openvm-k256 = { version = "1.2.0", git = "https://github.com/openvm-org/openvm.git", package = "k256" }
 hex-literal = { version = "0.4.1", default-features = false }
 # openvm-keccak256 = { git = "https://github.com/openvm-org/openvm.git" }
-openvm-sha2 = { git = "https://github.com/openvm-org/openvm.git" }
+# openvm-sha2 = { rev = "bdb4831", git = "https://github.com/openvm-org/openvm.git" }
+openvm-sha256-guest = { rev = "bdb4831", git = "https://github.com/openvm-org/openvm.git" }
 elliptic-curve = { version = "0.13.8" }
+openvm-algebra-moduli-macros = { rev = "bdb4831", git = "https://github.com/openvm-org/openvm.git" }
+openvm-ecc-sw-macros = { rev = "bdb4831", git = "https://github.com/openvm-org/openvm.git" }
 
 [features]
 default = []

@@ -9,5 +9,5 @@ cargo openvm keygen
 
 echo "Proving..."
 
-time cargo openvm prove app
+# time cargo openvm prove app
 time cargo openvm prove stark
